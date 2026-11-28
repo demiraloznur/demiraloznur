@@ -23,6 +23,7 @@ Bilgisayar Programcılığı mezunuyum. Kişisel projelerle kendimi geliştiriyo
 ![HTML5](https://img.shields.io/badge/HTML5-2B211C?style=flat-square&logo=html5&logoColor=C4A48C)
 ![CSS3](https://img.shields.io/badge/CSS3-2B211C?style=flat-square&logo=css&logoColor=C4A48C)
 ![JavaScript](https://img.shields.io/badge/JavaScript-2B211C?style=flat-square&logo=javascript&logoColor=C4A48C)
+![GSAP](https://img.shields.io/badge/GSAP-2B211C?style=flat-square&logo=gsap&logoColor=C4A48C)
 ![SQL](https://img.shields.io/badge/SQL-2B211C?style=flat-square&logo=sqlite&logoColor=C4A48C)
 ![Git](https://img.shields.io/badge/Git-2B211C?style=flat-square&logo=git&logoColor=C4A48C)
 ![Figma](https://img.shields.io/badge/Figma-2B211C?style=flat-square&logo=figma&logoColor=C4A48C)
@@ -35,6 +36,8 @@ Bilgisayar Programcılığı mezunuyum. Kişisel projelerle kendimi geliştiriyo
   Active Directory, donanım/yazılım kurulumu, ağ desteği, yedekleme ve sistem izleme.
 
 ### Öne çıkan projeler
+
+**[Shadow and Bones Gym · Scroll storytelling](https://github.com/demiraloznur/shadow-and-bones-gym)** · [Canlı demo](https://demiraloznur.github.io/shadow-and-bones-gym/): Hayali bir spor salonu için tek sayfalık tanıtım sitesi. GSAP ScrollTrigger ile parallax, sabitlenen ve yatay kayan bölümler, üst üste binen kartlar; Lenis ile yumuşak kaydırma. Mobilde ve hareket azaltma ayarında sadeleşiyor, fotoğraf üstündeki metinlerin kontrastı ölçülerek ayarlandı; Vite ile derlenip GitHub Actions ile yayınlanıyor.
 
 **[ölçü studio · Yönetim paneli](https://github.com/demiraloznur/olcu-studio-panel)**: İnternet Programcılığı dersindeki Mini CRM ödevimden geliştirdiğim, kurgusal bir iç mimarlık stüdyosu için müşteri ve proje takip paneli. ASP.NET Core MVC, SQL Server ve elle yazılmış parametreli SQL; rol tabanlı yetki, güvenli şifre saklama, arama ve filtre, ilerleme notları ve xUnit testleri. Commit geçmişi okul teslimden bugüne her adımı gösteriyor.
 
